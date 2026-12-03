@@ -53,7 +53,7 @@ namespace ShoryoumaTaxi
         struct Msg { public string text; public float dur, at, t0; }
 
         // ===================== 状態 =====================
-        enum Mode { Title, Play, Pause, Result, Shop, Book, Name }
+        enum Mode { Title, StageSelect, NameChange, Play, Pause, Result, Shop, Book, Name }
         Mode mode = Mode.Title;
 
         int stage = 1; StageDef st;
